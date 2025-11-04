@@ -1,0 +1,768 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Dama",
+      "email": "dama@example.com",
+      "role": "User",
+      "department": "Dev",
+      "fixedDays": [
+        2,
+        5
+      ]
+    },
+    {
+      "id": "u2",
+      "name": "Carlos",
+      "email": "carlos@example.com",
+      "role": "User",
+      "department": "Dev",
+      "fixedDays": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "u3",
+      "name": "Ana",
+      "email": "ana@example.com",
+      "role": "Manager",
+      "department": "Ops",
+      "fixedDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "areas": [
+    {
+      "id": "a1",
+      "name": "Andar 4 - Open Space"
+    }
+  ],
+  "desks": [
+    {
+      "id": "d1",
+      "code": "D-01",
+      "areaId": "a1",
+      "x": 1,
+      "y": 1,
+      "isActive": true
+    },
+    {
+      "id": "d2",
+      "code": "D-02",
+      "areaId": "a1",
+      "x": 2,
+      "y": 1,
+      "isActive": true
+    },
+    {
+      "id": "d3",
+      "code": "D-03",
+      "areaId": "a1",
+      "x": 3,
+      "y": 1,
+      "isActive": true
+    },
+    {
+      "id": "d4",
+      "code": "D-04",
+      "areaId": "a1",
+      "x": 1,
+      "y": 2,
+      "isActive": true
+    },
+    {
+      "id": "d5",
+      "code": "D-05",
+      "areaId": "a1",
+      "x": 2,
+      "y": 2,
+      "isActive": true
+    },
+    {
+      "id": "d6",
+      "code": "D-06",
+      "areaId": "a1",
+      "x": 3,
+      "y": 2,
+      "isActive": true
+    },
+    {
+      "id": "d7",
+      "code": "D-07",
+      "areaId": "a1",
+      "x": 1,
+      "y": 3,
+      "isActive": true
+    },
+    {
+      "id": "d8",
+      "code": "D-08",
+      "areaId": "a1",
+      "x": 2,
+      "y": 3,
+      "isActive": true
+    },
+    {
+      "id": "d9",
+      "code": "D-09",
+      "areaId": "a1",
+      "x": 3,
+      "y": 3,
+      "isActive": true
+    }
+  ],
+  "reservations": [
+    {
+      "id": "r1",
+      "userId": "u2",
+      "deskId": "d1",
+      "date": "2025-01-27",
+      "status": "Reserved",
+      "createdAt": "2025-01-10T10:00:00Z",
+      "isFixedDay": true
+    },
+    {
+      "id": "r2",
+      "userId": "u1",
+      "deskId": "d2",
+      "date": "2025-01-27",
+      "status": "CheckedIn",
+      "createdAt": "2025-01-11T10:00:00Z",
+      "isFixedDay": true
+    },
+    {
+      "id": "r3",
+      "userId": "u1",
+      "deskId": "d2",
+      "date": "2025-01-28",
+      "status": "NoShow",
+      "createdAt": "2025-01-11T10:05:00Z",
+      "isFixedDay": false,
+      "justification": "Reunião externa"
+    },
+    {
+      "id": "r4",
+      "userId": "u3",
+      "deskId": "d3",
+      "date": "2025-01-27",
+      "status": "Reserved",
+      "createdAt": "2025-01-12T09:00:00Z",
+      "isFixedDay": true
+    },
+    {
+      "id": "r5",
+      "userId": "u2",
+      "deskId": "d4",
+      "date": "2025-01-28",
+      "status": "Reserved",
+      "createdAt": "2025-01-13T14:00:00Z",
+      "isFixedDay": true
+    },
+    {
+      "id": "r6",
+      "userId": "u1",
+      "deskId": "d2",
+      "date": "2025-01-30",
+      "status": "NoShow",
+      "createdAt": "2025-01-14T08:00:00Z",
+      "isFixedDay": true,
+      "justification": "Consulta médica"
+    },
+    {
+      "id": "r8",
+      "userId": "u1",
+      "deskId": "d3",
+      "date": "2025-02-04",
+      "status": "Reserved",
+      "createdAt": "2025-01-16T10:00:00Z",
+      "isFixedDay": true
+    },
+    {
+      "id": "r9",
+      "userId": "u1",
+      "deskId": "d4",
+      "date": "2025-02-07",
+      "status": "Reserved",
+      "createdAt": "2025-01-17T11:00:00Z",
+      "isFixedDay": true
+    },
+    {
+      "id": "r10",
+      "userId": "u1",
+      "deskId": "d5",
+      "date": "2025-02-11",
+      "status": "Reserved",
+      "createdAt": "2025-01-18T12:00:00Z",
+      "isFixedDay": true
+    },
+    {
+      "id": "r11",
+      "userId": "u1",
+      "deskId": "d6",
+      "date": "2025-02-14",
+      "status": "Reserved",
+      "createdAt": "2025-01-19T13:00:00Z",
+      "isFixedDay": true
+    },
+    {
+      "id": "r12",
+      "userId": "u1",
+      "deskId": "d7",
+      "date": "2025-02-18",
+      "status": "Reserved",
+      "createdAt": "2025-01-20T14:00:00Z",
+      "isFixedDay": true
+    },
+    {
+      "id": "r13",
+      "userId": "u1",
+      "deskId": "d8",
+      "date": "2025-02-21",
+      "status": "Reserved",
+      "createdAt": "2025-01-21T15:00:00Z",
+      "isFixedDay": true
+    },
+    {
+      "id": "r14",
+      "userId": "u1",
+      "deskId": "d9",
+      "date": "2025-02-25",
+      "status": "Reserved",
+      "createdAt": "2025-01-22T16:00:00Z",
+      "isFixedDay": true
+    },
+    {
+      "id": "r15",
+      "userId": "u1",
+      "deskId": "d1",
+      "date": "2025-02-28",
+      "status": "Reserved",
+      "createdAt": "2025-01-23T17:00:00Z",
+      "isFixedDay": true
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-23",
+      "userId": "u2",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:17:26.550Z",
+      "isFixedDay": true,
+      "id": "ybnNdrj"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-23",
+      "userId": "u2",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:17:26.581Z",
+      "isFixedDay": true,
+      "id": "_MsNDgv"
+    },
+    {
+      "deskId": "d2",
+      "date": "2025-10-23",
+      "userId": "u3",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:21:07.798Z",
+      "isFixedDay": true,
+      "id": "IX7dR19"
+    },
+    {
+      "deskId": "d2",
+      "date": "2025-10-23",
+      "userId": "u3",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:21:07.813Z",
+      "isFixedDay": true,
+      "id": "F8gwQyW"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-24",
+      "userId": "u3",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:23:17.852Z",
+      "isFixedDay": true,
+      "id": "F5r7J8J"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-25",
+      "userId": "u2",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:23:29.004Z",
+      "isFixedDay": true,
+      "id": "2JaYbPS"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-25",
+      "userId": "u3",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:23:29.011Z",
+      "isFixedDay": true,
+      "id": "Smx_0M1"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-01",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:29:06.649Z",
+      "isFixedDay": true,
+      "id": "Y2Zgkti"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-01",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:29:06.682Z",
+      "isFixedDay": true,
+      "id": "bFdgENR"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-04",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:29:06.834Z",
+      "isFixedDay": true,
+      "id": "GNQA7ut"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-04",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:29:06.849Z",
+      "isFixedDay": true,
+      "id": "ApUAIHD"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-08",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:29:06.999Z",
+      "isFixedDay": true,
+      "id": "DIcyXYV"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-08",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:29:07.018Z",
+      "isFixedDay": true,
+      "id": "Mh9qfgH"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-11",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:29:07.149Z",
+      "isFixedDay": true,
+      "id": "I-U2rww"
+    },
+    {
+      "deskId": "d2",
+      "date": "2025-10-11",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:29:07.185Z",
+      "isFixedDay": true,
+      "id": "JUzMclg"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-15",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:29:07.301Z",
+      "isFixedDay": true,
+      "id": "foPn9o1"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-15",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:29:07.320Z",
+      "isFixedDay": true,
+      "id": "C4mlsi6"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-18",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:29:07.519Z",
+      "isFixedDay": true,
+      "id": "mxWuqPo"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-18",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:29:07.534Z",
+      "isFixedDay": true,
+      "id": "zz4jMwQ"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-22",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:29:07.749Z",
+      "isFixedDay": true,
+      "id": "h2coYA9"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-22",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:29:07.781Z",
+      "isFixedDay": true,
+      "id": "0syL20t"
+    },
+    {
+      "deskId": "d2",
+      "date": "2025-10-25",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:30:15.164Z",
+      "isFixedDay": true,
+      "id": "pd8n-ZU"
+    },
+    {
+      "deskId": "d2",
+      "date": "2025-10-25",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:30:15.183Z",
+      "isFixedDay": true,
+      "id": "5fIhipA"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-29",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:30:15.283Z",
+      "isFixedDay": true,
+      "id": "3UjqUWI"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-29",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:30:15.292Z",
+      "isFixedDay": true,
+      "id": "fQly1rQ"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-02",
+      "userId": "u2",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:30:15.545Z",
+      "isFixedDay": true,
+      "id": "xp0MHX5"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-02",
+      "userId": "u2",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:30:15.560Z",
+      "isFixedDay": true,
+      "id": "3tvtkd0"
+    },
+    {
+      "deskId": "d2",
+      "date": "2025-10-04",
+      "userId": "u2",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:30:15.644Z",
+      "isFixedDay": true,
+      "id": "im6CAZc"
+    },
+    {
+      "deskId": "d3",
+      "date": "2025-10-04",
+      "userId": "u2",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:30:15.685Z",
+      "isFixedDay": true,
+      "id": "7tB1b_0"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-07",
+      "userId": "u2",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:30:15.752Z",
+      "isFixedDay": true,
+      "id": "oPponU5"
+    },
+    {
+      "deskId": "d2",
+      "date": "2025-10-07",
+      "userId": "u2",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:30:15.779Z",
+      "isFixedDay": true,
+      "id": "q9bR0LQ"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-03",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:33:22.538Z",
+      "isFixedDay": true,
+      "id": "Z65Gj6b"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-03",
+      "userId": "u1",
+      "status": "NoShow",
+      "createdAt": "2025-10-23T19:33:22.554Z",
+      "isFixedDay": true,
+      "id": "26RUrQt",
+      "justification": "vou ficar remoto porque ja fui outro dia"
+    },
+    {
+      "deskId": "d3",
+      "date": "2025-10-07",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:33:22.737Z",
+      "isFixedDay": true,
+      "id": "EY2EQj6"
+    },
+    {
+      "deskId": "d3",
+      "date": "2025-10-07",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:33:22.753Z",
+      "isFixedDay": true,
+      "id": "WMhEDPa"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-10",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:33:22.937Z",
+      "isFixedDay": true,
+      "id": "Xt0iZGF"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-10",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:33:22.953Z",
+      "isFixedDay": true,
+      "id": "6F5mgfk"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-14",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:33:23.116Z",
+      "isFixedDay": true,
+      "id": "WrpL86Z"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-14",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:33:23.123Z",
+      "isFixedDay": true,
+      "id": "61N7Qgq"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-17",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:33:23.270Z",
+      "isFixedDay": true,
+      "id": "avaKfd1"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-17",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:33:23.286Z",
+      "isFixedDay": true,
+      "id": "kkFcwGi"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-21",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:33:23.403Z",
+      "isFixedDay": true,
+      "id": "1KrrH-m"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-21",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:33:23.435Z",
+      "isFixedDay": true,
+      "id": "D739aWS"
+    },
+    {
+      "deskId": "d2",
+      "date": "2025-10-24",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:33:23.653Z",
+      "isFixedDay": true,
+      "id": "7DBQO9n"
+    },
+    {
+      "deskId": "d2",
+      "date": "2025-10-24",
+      "userId": "u1",
+      "status": "NoShow",
+      "createdAt": "2025-10-23T19:33:23.669Z",
+      "isFixedDay": true,
+      "id": "CBWyuBU",
+      "justification": "não fui pq to de home"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-31",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:33:24.037Z",
+      "isFixedDay": true,
+      "id": "C0ouiSD"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-31",
+      "userId": "u1",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:33:24.069Z",
+      "isFixedDay": true,
+      "id": "uJXjH-7"
+    },
+    {
+      "deskId": "d2",
+      "date": "2025-10-01",
+      "userId": "u2",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:33:24.404Z",
+      "isFixedDay": true,
+      "id": "m3P7k5U"
+    },
+    {
+      "deskId": "d2",
+      "date": "2025-10-01",
+      "userId": "u2",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:33:24.435Z",
+      "isFixedDay": true,
+      "id": "gXDoycC"
+    },
+    {
+      "deskId": "d2",
+      "date": "2025-10-03",
+      "userId": "u2",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:33:24.655Z",
+      "isFixedDay": true,
+      "id": "JJQmfeL"
+    },
+    {
+      "deskId": "d2",
+      "date": "2025-10-03",
+      "userId": "u2",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:33:24.669Z",
+      "isFixedDay": true,
+      "id": "rw9K0rg"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-06",
+      "userId": "u2",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:33:24.820Z",
+      "isFixedDay": true,
+      "id": "b1JQBH9"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-06",
+      "userId": "u2",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:33:24.836Z",
+      "isFixedDay": true,
+      "id": "BRWqE1M"
+    },
+    {
+      "deskId": "d2",
+      "date": "2025-10-08",
+      "userId": "u2",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:33:25.021Z",
+      "isFixedDay": true,
+      "id": "7ptmk9Y"
+    },
+    {
+      "deskId": "d2",
+      "date": "2025-10-08",
+      "userId": "u2",
+      "status": "Reserved",
+      "createdAt": "2025-10-23T19:33:25.053Z",
+      "isFixedDay": true,
+      "id": "n_4UdQP"
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-10-28",
+      "userId": "u1",
+      "status": "CheckedIn",
+      "createdAt": "2025-10-28T17:47:20.655Z",
+      "isFixedDay": false,
+      "id": "rRQQI3z",
+      "justification": null
+    },
+    {
+      "deskId": "d1",
+      "date": "2025-11-04",
+      "userId": "u1",
+      "status": "NoShow",
+      "createdAt": "2025-11-04T11:41:02.050Z",
+      "isFixedDay": false,
+      "id": "76GjOCS",
+      "justification": "teste"
+    }
+  ]
+}
